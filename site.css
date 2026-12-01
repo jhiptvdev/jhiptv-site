@@ -551,7 +551,7 @@ html.mopen{overflow:hidden}
 @media (max-width:620px){.v6 .epg{grid-template-columns:1fr}.v6 .ep{grid-template-columns:42px minmax(0,1fr);padding:16px 16px 18px}}
 
 /* lojas */
-.v6 .stores{grid-template-columns:repeat(2,minmax(0,1.3fr)) repeat(3,minmax(0,1fr))}
+.v6 .stores{grid-template-columns:repeat(3,minmax(0,1.25fr)) repeat(2,minmax(0,1fr))}
 .v6 .store.soon{border-style:solid;border-color:#1d2543;background:rgba(15,21,48,.5)}
 .v6 .store.soon h3,.v6 .store.soon small,.v6 .store.soon .ic{opacity:.62}
 .v6 .store.soon .tag{text-transform:none;letter-spacing:0;font:600 13px/1 var(--font);color:var(--muted);background:none;border-color:var(--line)}
@@ -587,3 +587,19 @@ html.mopen{overflow:hidden}
 @keyframes d6fl{0%,65%{opacity:0}68%{opacity:1}74%,100%{opacity:0}}
 
 .store .badge{margin-top:auto;display:block;padding-top:4px}.store .badge img{display:block;height:44px;width:auto;max-width:100%}
+
+.badge img.gp{height:67px;max-width:none;margin:-11.5px -12px}
+/* lojas: 5 cartões iguais numa só linha; «Disponível», versão e botão alinhados no fundo */
+.v6 .stores{grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:1fr;gap:12px}
+.v6 .stores .store{padding:18px 15px 16px;gap:12px}
+.v6 .stores .store h3{font-size:16px;line-height:1.25}
+.v6 .stores .store small{font-size:13px}
+.v6 .stores .vr{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:7px;row-gap:5px;margin-top:auto;white-space:nowrap}
+.v6 .stores .vr em{display:block;visibility:hidden;grid-column:1/-1;padding-left:0;border-left:0}
+.v6 .stores .vr.on em{visibility:visible}
+.v6 .stores .badge{margin-top:0}
+.v6 .stores .badge img{height:36px}
+.v6 .stores .badge img.gp{height:55px;max-width:none;margin:-9.5px -10px}
+.v6 .stores .store .tag{margin-top:auto}
+@media (max-width:1040px){.v6 .stores{grid-template-columns:repeat(4,minmax(0,1fr))}.v6 .stores .store,.v6 .stores .store:not(.soon){grid-column:span 2}.v6 .stores .store:nth-child(5){grid-column:2/span 2}.v6 .stores .badge img{height:44px}.v6 .stores .badge img.gp{height:67px;margin:-11.5px -12px}}
+@media (max-width:560px){.v6 .stores{grid-template-columns:minmax(0,1fr)}.v6 .stores .store,.v6 .stores .store:not(.soon),.v6 .stores .store:nth-child(5){grid-column:auto}}
