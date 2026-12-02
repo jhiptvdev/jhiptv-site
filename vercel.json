@@ -57,6 +57,19 @@
           "value": "no-cache, max-age=0"
         }
       ]
+    },
+    {
+      "source": "/lista-demo.m3u",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Content-Type",
+          "value": "audio/x-mpegurl; charset=utf-8"
+        }
+      ]
     }
   ]
 }
