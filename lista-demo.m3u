@@ -1,13 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="demo1" group-title="Demo channels (test streams)",JH Demo Channel
-https://jhtvplayer.com/demo/hls/index.m3u8
-#EXTINF:-1 tvg-id="demo2" group-title="Demo channels (test streams)",Apple BipBop (test stream)
+#EXTINF:-1 tvg-id="jhdemo1" tvg-logo="https://jhtvplayer.com/demo/p/ch1.png" group-title="Demo channels",JH Demo Channel 1
+https://jhtvplayer.com/demo/live1/index.m3u8
+#EXTINF:-1 tvg-id="jhdemo2" tvg-logo="https://jhtvplayer.com/demo/p/ch2.png" group-title="Demo channels",JH Demo Channel 2
+https://jhtvplayer.com/demo/live2/index.m3u8
+#EXTINF:-1 tvg-id="bipbop1" group-title="Public test streams",Apple BipBop (HLS test stream)
 https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
-#EXTINF:-1 tvg-id="demo3" group-title="Demo channels (test streams)",Apple Advanced Stream (test)
+#EXTINF:-1 tvg-id="bipbop2" group-title="Public test streams",Apple BipBop HEVC (HLS test stream)
 https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8
-#EXTINF:-1 tvg-id="demo4" group-title="Demo channels (test streams)",Mux Test Stream
+#EXTINF:-1 tvg-id="bbb" group-title="Public test streams",Big Buck Bunny (Blender Foundation, CC BY 3.0) - Mux test stream
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
-#EXTINF:-1 group-title="Demo movies",JH Demo Movie
-https://jhtvplayer.com/demo/film.mp4
-#EXTINF:-1 group-title="Demo movies",Big Buck Bunny (Blender Foundation, CC BY)
-https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4
+#EXTINF:-1 tvg-logo="https://jhtvplayer.com/demo/p/m0.jpg" group-title="Demo films",Golden Hills (demo film)
+https://jhtvplayer.com/demo/movie/golden-hills.mp4
+#EXTINF:-1 tvg-logo="https://jhtvplayer.com/demo/p/m1.jpg" group-title="Demo films",Blue Tide (demo film)
+https://jhtvplayer.com/demo/movie/blue-tide.mp4
+#EXTINF:-1 tvg-logo="https://jhtvplayer.com/demo/p/m2.jpg" group-title="Demo films",Night Skyline (demo film)
+https://jhtvplayer.com/demo/movie/night-skyline.mp4
+#EXTINF:-1 tvg-logo="https://jhtvplayer.com/demo/p/sa.jpg" group-title="Demo series",Harbor Lights - Episode 1 (demo)
+https://jhtvplayer.com/demo/series/harbor-lights-e1.mp4
+#EXTINF:-1 tvg-logo="https://jhtvplayer.com/demo/p/sa.jpg" group-title="Demo series",Harbor Lights - Episode 2 (demo)
+https://jhtvplayer.com/demo/series/harbor-lights-e2.mp4
