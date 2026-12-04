@@ -603,3 +603,7 @@ html.mopen{overflow:hidden}
 .v6 .stores .store .tag{margin-top:auto}
 @media (max-width:1040px){.v6 .stores{grid-template-columns:repeat(4,minmax(0,1fr))}.v6 .stores .store,.v6 .stores .store:not(.soon){grid-column:span 2}.v6 .stores .store:nth-child(5){grid-column:2/span 2}.v6 .stores .badge img{height:44px}.v6 .stores .badge img.gp{height:67px;margin:-11.5px -12px}}
 @media (max-width:560px){.v6 .stores{grid-template-columns:minmax(0,1fr)}.v6 .stores .store,.v6 .stores .store:not(.soon),.v6 .stores .store:nth-child(5){grid-column:auto}}
+/* emblemas das lojas todos com a mesma largura */
+.stores .store .badge img{width:160px;height:auto;max-width:none}
+.stores .store .badge img.gp{width:186px;height:auto;margin:-12.4px -13px}
+@media (min-width:1041px){.v6 .stores .store .badge img{width:132px;height:auto}.v6 .stores .store .badge img.gp{width:154px;height:auto;margin:-10.3px -11px}}
