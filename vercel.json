@@ -71,5 +71,40 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?jhiptv\\.com"
+        }
+      ],
+      "destination": "https://jhtvplayer.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:page(index|index\\.html|samsung|samsung\\.html|privacidade|privacidade\\.html|termos|termos\\.html|404\\.html)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?jhiptv\\.com"
+        }
+      ],
+      "destination": "https://jhtvplayer.com/:page",
+      "permanent": true
+    },
+    {
+      "source": "/:file(JH-IPTV-Samsung.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?jhiptv\\.com"
+        }
+      ],
+      "destination": "https://jhtvplayer.com/:file",
+      "permanent": true
+    }
   ]
 }
