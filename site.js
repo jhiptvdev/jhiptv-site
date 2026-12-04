@@ -1,4 +1,4 @@
-/* JH IPTV — idiomas do site (pt, en, es, fr, de, it) */
+/* JH TV Player — idiomas do site (pt, en, es, fr, de, it) */
 var JH_LANGS=["pt", "en", "es", "fr", "de", "it", "nl", "pl", "ro", "tr", "id", "hi", "ar", "ur"],JH_RTL={ar:1,ur:1},JH_IMG={pt:1,en:1,es:1,fr:1,de:1,it:1};
 var JH_COMMON={
 pt:{nav_feat:"Funcionalidades",nav_dl:"Descarregar",nav_qr:"Telemóvel → TV",nav_ct:"Contacto",foot_priv:"Política de privacidade",foot_terms:"Termos de utilização",foot_ct:"Contacto",foot_home:"Início",skip:"Saltar para o conteúdo"},

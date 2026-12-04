@@ -1,4 +1,4 @@
-/* JH IPTV — enviar a lista do telemóvel para a TV (cifrado com o código da TV) */
+/* JH TV Player — enviar a lista do telemóvel para a TV (cifrado com o código da TV) */
 var JHPAIR=(function(){
   var A="23456789ABCDEFGHJKLMNPQRSTUVWXYZ",RELAY="https://ntfy.sh/";
   function u8(s){s=unescape(encodeURIComponent(s));var b=new Uint8Array(s.length);for(var i=0;i<s.length;i++)b[i]=s.charCodeAt(i);return b}
